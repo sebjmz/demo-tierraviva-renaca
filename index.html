@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="meta-title">Cargando Demo...</title>
+    <meta name="description" id="meta-desc" content="">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #143627;
+            --accent-color: #c5a059;
+            --bg-cream: #fcfaf7;
+            --text-dark: #143627;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-cream); color: var(--text-dark); }
+        .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+        .bg-primary { background-color: var(--primary-color); }
+        .text-primary { color: var(--primary-color); }
+        .border-primary { border-color: var(--primary-color); }
+        .bg-accent { background-color: var(--accent-color); }
+        .text-accent { color: var(--accent-color); }
+        .border-accent { border-color: var(--accent-color); }
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .hide-scroll { scrollbar-width: none; }
+        @keyframes marquee-infinite {
+            0% { transform: translate3d(0%, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+        .animate-marquee { display: flex; min-width: 100%; animation: marquee-infinite 28s linear infinite; }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-200">
+
+    <!-- Barra Superior de Anuncios -->
+    <div class="bg-primary text-white text-[10px] uppercase tracking-[0.2em] py-2.5 overflow-hidden border-b border-white/10">
+        <div class="animate-marquee whitespace-nowrap flex gap-12" id="top-marquee"></div>
+    </div>
+
+    <!-- Header Sticky -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-zinc-200/70 transition-all">
+        <div class="max-w-[1600px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <span id="brand-badge" class="w-9 h-9 rounded-full bg-primary text-accent flex items-center justify-center font-serif italic text-xl font-bold">M</span>
+                <div>
+                    <span id="brand-name" class="font-serif italic text-2xl md:text-3xl font-semibold tracking-tight block leading-none">Marca</span>
+                    <span id="brand-tagline" class="text-[9px] uppercase tracking-[0.25em] opacity-60 block mt-0.5">Reñaca · Viña del Mar</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <a href="#catalogo" class="hover:text-accent transition-colors">Catálogo</a>
+                <a href="#b2b" class="hover:text-accent transition-colors" id="nav-b2b-label">Empresas & Suscripciones</a>
+                <a href="#ubicacion" class="hover:text-accent transition-colors">Despacho & Retiro</a>
+                <a href="#faq" class="hover:text-accent transition-colors">Preguntas</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <span class="hidden sm:inline-block text-[9px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300">
+                    VISTA PREVIA DEMO
+                </span>
+                <button onclick="toggleCart()" class="relative px-4 py-2.5 bg-primary text-white text-[10px] font-bold uppercase tracking-widest rounded-full hover:opacity-90 transition flex items-center gap-2 shadow-sm">
+                    <span id="cart-btn-label">Bolsa</span>
+                    <span id="cart-count" class="bg-accent text-primary font-extrabold px-2 py-0.5 rounded-full text-[10px]">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Portada -->
+    <section class="relative w-full min-h-[78vh] flex items-center bg-primary text-white overflow-hidden">
+        <img id="hero-bg" src="" alt="Portada" class="absolute inset-0 w-full h-full object-cover opacity-45 scale-105 transition-transform duration-1000">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent"></div>
+        <div class="relative z-10 max-w-[1600px] mx-auto px-6 md:px-12 py-20 w-full">
+            <div class="max-w-2xl space-y-6">
+                <span id="hero-kicker" class="inline-block text-accent text-[11px] font-bold uppercase tracking-[0.35em]">Calidad Artesanal en Reñaca</span>
+                <h1 id="hero-title" class="text-5xl md:text-7xl font-serif italic leading-[1.05]">Título Principal</h1>
+                <p id="hero-subtitle" class="text-base md:text-lg text-white/80 font-light leading-relaxed">Subtítulo descriptivo del negocio.</p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#catalogo" id="hero-cta-primary" class="px-8 py-4 bg-accent text-primary font-bold text-xs uppercase tracking-[0.2em] hover:brightness-110 transition shadow-lg">Ver Catálogo</a>
+                    <a id="hero-cta-wa" href="#" target="_blank" class="px-8 py-4 border border-white/40 text-white font-bold text-xs uppercase tracking-[0.2em] hover:bg-white hover:text-primary transition">Pedir por WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Confianza -->
+    <section class="bg-white border-b border-zinc-200/80 py-6">
+        <div id="trust-bar" class="max-w-[1600px] mx-auto px-6 md:px-12 grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left"></div>
+    </section>
+
+    <!-- Catálogo Principal (Estilo La Foresta Vault) -->
+    <section id="catalogo" class="bg-white py-16 md:py-24">
+        <div class="max-w-[1600px] mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-zinc-200 mb-8">
+                <div>
+                    <h2 id="catalog-title" class="text-4xl md:text-6xl font-serif italic text-primary">Nuestra Selección</h2>
+                    <div id="category-tabs" class="flex items-center gap-6 mt-5 overflow-x-auto hide-scroll text-[11px] font-bold uppercase tracking-[0.2em]"></div>
+                </div>
+                <div class="bg-[#fcfaf7] border border-zinc-200 px-4 py-2.5 rounded-full inline-flex items-center gap-3 self-start md:self-auto">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                    </span>
+                    <span id="live-status" class="text-[10px] uppercase tracking-widest font-bold text-primary">Stock fresco disponible hoy</span>
+                </div>
+            </div>
+
+            <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-5 md:gap-x-8 gap-y-10"></div>
+        </div>
+    </section>
+
+    <!-- Sección B2B / Suscripciones / Diferenciador -->
+    <section id="b2b" class="bg-primary text-white py-24 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8">
+                <span id="b2b-kicker" class="text-accent text-xs font-bold uppercase tracking-[0.4em]">Programa Exclusivo</span>
+                <h2 id="b2b-title" class="text-5xl md:text-6xl font-serif italic leading-none">Abastecimiento & Suscripciones</h2>
+                <p id="b2b-desc" class="text-white/70 text-base font-light leading-relaxed"></p>
+                <div id="b2b-cards" class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-2"></div>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/15 aspect-[4/3]">
+                <img id="b2b-img" src="" alt="Servicio" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Zonas de Despacho y Retiro -->
+    <section id="ubicacion" class="py-20 bg-[#fcfaf7] border-t border-zinc-200/70">
+        <div class="max-w-[1400px] mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-4">
+                <span class="text-accent text-[11px] font-bold uppercase tracking-[0.3em]">Cobertura Local</span>
+                <h3 class="text-4xl font-serif italic text-primary">Despacho Express y Retiro en Local</h3>
+                <p id="location-address" class="text-sm text-zinc-600"></p>
+                <p id="location-hours" class="text-sm text-zinc-600 font-semibold"></p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-zinc-200 shadow-sm">
+                <h4 class="text-xs font-bold uppercase tracking-widest mb-4 text-primary">Tarifas de Despacho por Sector</h4>
+                <div id="delivery-zones-list" class="divide-y divide-zinc-100 text-sm"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="faq" class="py-20 bg-white border-t border-zinc-200/70">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-serif italic text-center text-primary mb-12">Preguntas Frecuentes</h2>
+            <div id="faq-list" class="space-y-4"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white/70 py-14 px-6 border-t border-white/10 text-xs">
+        <div class="max-w-[1600px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <span id="footer-brand" class="font-serif italic text-2xl text-white block">Marca</span>
+                <span id="footer-copy" class="opacity-60 mt-1 block">Todos los derechos reservados.</span>
+            </div>
+            <div class="text-center md:text-right">
+                <span class="inline-block px-3 py-1 rounded bg-white/10 text-accent text-[10px] uppercase tracking-widest">
+                    Demo Interactiva creada con Molde Web Express
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Drawer Carrito / Cotización Lateral -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/60 backdrop-blur-xs"></div>
+        <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col justify-between p-6 overflow-y-auto">
+            <div>
+                <div class="flex items-center justify-between pb-4 border-b border-zinc-200">
+                    <h3 class="font-serif italic text-2xl text-primary" id="drawer-title">Tu Pedido</h3>
+                    <button onclick="toggleCart()" class="text-zinc-400 hover:text-black text-xl font-bold px-2">✕</button>
+                </div>
+
+                <div id="cart-items" class="divide-y divide-zinc-100 my-4 max-h-[38vh] overflow-y-auto"></div>
+
+                <!-- Upsells dinámicos -->
+                <div id="upsells-box" class="mt-4 pt-4 border-t border-zinc-200 hidden">
+                    <p class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-3">Complementa tu pedido</p>
+                    <div id="upsells-list" class="space-y-2"></div>
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-zinc-200 space-y-4 bg-zinc-50 -mx-6 -mb-6 p-6">
+                <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-1">Sector de Despacho / Retiro</label>
+                    <select id="checkout-zone" onchange="renderCart()" class="w-full border border-zinc-300 rounded-lg px-3 py-2 text-xs bg-white"></select>
+                </div>
+                <div class="flex justify-between text-xs text-zinc-500">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">$0</span>
+                </div>
+                <div class="flex justify-between text-xs text-zinc-500">
+                    <span>Despacho</span>
+                    <span id="cart-shipping">$0</span>
+                </div>
+                <div class="flex justify-between text-lg font-serif font-bold text-primary pt-2 border-t border-zinc-200">
+                    <span>Total Estimado</span>
+                    <span id="cart-total">$0</span>
+                </div>
+                <button onclick="sendWhatsAppOrder()" class="w-full py-3.5 bg-primary text-accent font-bold text-xs uppercase tracking-[0.2em] rounded-lg hover:opacity-95 transition shadow-md">
+                    Finalizar Pedido por WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

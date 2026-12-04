@@ -1,0 +1,200 @@
+{
+  "mode": "ecommerce",
+  "brand": {
+    "name": "Tierra Viva Emporio",
+    "tagline": "Orgánico · Granel · Campo Libre · Reñaca",
+    "city": "Reñaca, Viña del Mar"
+  },
+  "seo": {
+    "title": "Tierra Viva Emporio | Productos Orgánicos y Frutos Secos en Reñaca",
+    "description": "Frutos secos, harinas sin gluten, aceites prensados en frío y huevos de gallina libre con despacho hoy en Reñaca, Concón y Viña del Mar."
+  },
+  "theme": {
+    "primary": "#1b3b2b",
+    "accent": "#c89d54",
+    "background": "#fcfaf5",
+    "text": "#1b3b2b"
+  },
+  "announcements": [
+    "DESPACHO EL MISMO DÍA EN REÑACA, CONCÓN Y VIÑA DEL MAR",
+    "HUEVOS DE GALLINA LIBRE RECIÉN RECOLECTADOS DE CAMPO",
+    "ENVÍO GRATIS SOBRE $35.000 EN SECTOR COSTERO"
+  ],
+  "hero": {
+    "kicker": "Alimentos Reales · Sin Procesados",
+    "title": "Nutrición pura directo del campo a tu mesa.",
+    "subtitle": "Selección curada de frutos secos tostados del día, harinas integrales y sin gluten, aceites extra virgen prensados en frío y huevos orgánicos de libre pastoreo.",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=80",
+    "ctaPrimary": "Explorar Despensa"
+  },
+  "trustBadges": [
+    {
+      "title": "Cosecha Fresca",
+      "desc": "Rotación semanal sin bodegaje largo"
+    },
+    {
+      "title": "Huevos Libre Pastoreo",
+      "desc": "Gallinas libres de jaula y antibióticos"
+    },
+    {
+      "title": "Granel Sustentable",
+      "desc": "Envases compostables y vidrio retornable"
+    },
+    {
+      "title": "Reparto Express",
+      "desc": "Entrega en menos de 3 horas en Reñaca"
+    }
+  ],
+  "catalogTitle": "Despensa Orgánica",
+  "liveStatus": "Stock fresco ingresado hoy · Reparto activo",
+  "products": [
+    {
+      "id": 1,
+      "category": "Huevos & Campo",
+      "name": "Bandeja 30 Huevos Orgánicos Libre Pastoreo",
+      "unit": "30 Unidades · Calibre XL",
+      "price": 11900,
+      "badge": "Más Vendido",
+      "img": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80",
+      "desc": "Yema naranja intensa, gallinas alimentadas con pasto y granos orgánicos."
+    },
+    {
+      "id": 2,
+      "category": "Frutos Secos",
+      "name": "Almendras Non Pareil Tostadas",
+      "unit": "Bolsa 1 Kg",
+      "price": 13500,
+      "badge": "Cosecha Nueva",
+      "img": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=80",
+      "desc": "Almendras chilenas enteras seleccionadas, tostadas suavemente sin sal."
+    },
+    {
+      "id": 3,
+      "category": "Frutos Secos",
+      "name": "Nueces Mariposa Extra Light",
+      "unit": "Bolsa 1 Kg",
+      "price": 12900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=800&q=80",
+      "desc": "Mitades intactas de sabor suave y alto contenido en Omega-3."
+    },
+    {
+      "id": 4,
+      "category": "Aceites",
+      "name": "Aceite de Oliva Extra Virgen Prensado en Frío",
+      "unit": "Botella Vidrio 500 ml",
+      "price": 14900,
+      "badge": "Acidez < 0.2%",
+      "img": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+      "desc": "Primera extracción en frío, notas frutadas verdes ideales para ensaladas."
+    },
+    {
+      "id": 5,
+      "category": "Aceites",
+      "name": "Aceite de Coco Orgánico Virgen",
+      "unit": "Frasco 450 ml",
+      "price": 9800,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80",
+      "desc": "Sin refinar ni blanquear, apto para cocina alta temperatura y repostería."
+    },
+    {
+      "id": 6,
+      "category": "Harinas",
+      "name": "Harina de Almendras Extra Fina",
+      "unit": "Bolsa 1 Kg",
+      "price": 15900,
+      "badge": "Keto / Sin Gluten",
+      "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+      "desc": "100% almendra pelada molida fina, ideal para panadería baja en carbohidratos."
+    },
+    {
+      "id": 7,
+      "category": "Harinas",
+      "name": "Harina de Avena Integral Orgánica",
+      "unit": "Bolsa 1 Kg",
+      "price": 4900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80",
+      "desc": "Molienda lenta en piedra para conservar toda su fibra soluble."
+    },
+    {
+      "id": 8,
+      "category": "Miel & Untables",
+      "name": "Miel Cruda Multiflora de Ulmo y Quillay",
+      "unit": "Frasco 1 Kg",
+      "price": 10500,
+      "badge": "Sin Filtrar",
+      "img": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=80",
+      "desc": "Miel pura sin pasteurizar, cristalización natural garantizada."
+    }
+  ],
+  "upsells": [
+    {
+      "id": 91,
+      "name": "Mix Semillas Zapallo y Girasol (250g)",
+      "price": 3500,
+      "img": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": 92,
+      "name": "Mantequilla de Maní 100% Natural (350g)",
+      "price": 5200,
+      "img": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "b2b": {
+    "navLabel": "Suscripción Semanal",
+    "kicker": "Canastas & Suscripciones",
+    "title": "Tu despensa llena cada semana sin pensar.",
+    "description": "Programa la entrega automática de tus huevos orgánicos, frutos secos y aceites todos los martes o viernes en Reñaca y Concón con un 12% de descuento permanente.",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80",
+    "items": [
+      {
+        "title": "Canasta Familiar Semanal",
+        "desc": "30 huevos de libre pastoreo + 2 kg de frutos secos + 1 harina a elección."
+      },
+      {
+        "title": "Abastecimiento Cafeterías & Restoranes",
+        "desc": "Formatos institucionales de 5 kg y bidones de aceite con factura directa."
+      }
+    ]
+  },
+  "contact": {
+    "whatsapp": "56994783520",
+    "address": "Av. Borgoño / Sector Jardín del Mar, Reñaca, Viña del Mar",
+    "hours": "Lunes a Domingo de 09:30 a 20:30 hrs"
+  },
+  "deliveryZones": [
+    {
+      "name": "Retiro en Tienda Reñaca",
+      "cost": 0
+    },
+    {
+      "name": "Reñaca / Jardín del Mar / Montemar",
+      "cost": 2500
+    },
+    {
+      "name": "Concón / Costa de Montemar",
+      "cost": 3500
+    },
+    {
+      "name": "Viña del Mar Centro / Recreo",
+      "cost": 3500
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Los huevos son realmente de gallina libre?",
+      "a": "Sí, provienen de planteles certificados de libre pastoreo en la V Región, sin jaulas ni hormonas."
+    },
+    {
+      "q": "¿Cuánto demora el despacho en Reñaca y Concón?",
+      "a": "Todos los pedidos ingresados antes de las 17:00 hrs se entregan el mismo día en bloques de 2 horas."
+    },
+    {
+      "q": "¿Venden al por mayor para restaurantes o pastelerías?",
+      "a": "Sí, contamos con sacos de 5 kg y 10 kg en harinas y frutos secos con precios preferenciales."
+    }
+  ]
+}
