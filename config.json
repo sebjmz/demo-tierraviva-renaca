@@ -161,7 +161,7 @@
     ]
   },
   "contact": {
-    "whatsapp": "56994783520",
+    "whatsapp": "56951134778",
     "address": "Av. Borgoño / Sector Jardín del Mar, Reñaca, Viña del Mar",
     "hours": "Lunes a Domingo de 09:30 a 20:30 hrs"
   },
@@ -196,5 +196,8 @@
       "q": "¿Venden al por mayor para restaurantes o pastelerías?",
       "a": "Sí, contamos con sacos de 5 kg y 10 kg en harinas y frutos secos con precios preferenciales."
     }
-  ]
+  ],
+  "demoBadge": true,
+  "demoUrl": "https://www.sebastianjimenez.cl/#demos",
+  "demoBadgeText": "Demo en vivo · así se vería una web de este rubro. Quiero una para mi negocio →"
 }

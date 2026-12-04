@@ -4,8 +4,13 @@ let activeCategory = "Todos";
 
 async function initDemo() {
     try {
-        const res = await fetch("config.json?v=" + Date.now());
-        CONFIG = await res.json();
+        CONFIG = window.__DEMO_CONFIG__ || null;
+        try {
+            const res = await fetch("config.json?v=" + Date.now());
+            if (res.ok) CONFIG = await res.json();
+        } catch (e) {}
+        if (!CONFIG) throw new Error("sin config");
+        renderDemoBadge();
         applyTheme();
         renderHeaderAndHero();
         renderCategories();
@@ -17,6 +22,16 @@ async function initDemo() {
     } catch (err) {
         console.error("Error cargando config.json:", err);
     }
+}
+
+
+function renderDemoBadge() {
+    const el = document.getElementById("demo-badge");
+    if (!el) return;
+    if (!CONFIG.demoBadge) { el.style.display = "none"; return; }
+    el.style.display = "block";
+    el.href = CONFIG.demoUrl || "https://www.sebastianjimenez.cl/#demos";
+    el.textContent = CONFIG.demoBadgeText || "Demo en vivo · así se vería una web de este rubro. Quiero una para mi negocio →";
 }
 
 function applyTheme() {
